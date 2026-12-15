@@ -1,7 +1,7 @@
 # Filestash publishes only a rolling :latest tag (no version tags), so this is
-# the :latest build of 2026-06-23 pinned by its multi-arch index digest. Bump
+# the :latest build of 2026-11-11 pinned by its multi-arch index digest. Bump
 # the digest deliberately, after CI passes.
-FROM docker.io/machines/filestash:latest@sha256:5348a9f12780379929999d08fa1423d5fd820fd5b1aed6591533681538f94646
+FROM docker.io/machines/filestash:latest@sha256:4fa3817dfb0bd1aa3601b590650ae42096927c12accc98d766eaa08f24bf9922
 
 ARG TARGETARCH=amd64
 USER root
